@@ -1,7 +1,6 @@
 #include <tensor/shape.hpp>
 
 namespace tensor {
-    class Shape{
-
-    };
+    Shape::Shape(std::initializer_list<std::size_t> dims)
+        : _dims(dims) {}
 }
